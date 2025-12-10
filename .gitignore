@@ -10,3 +10,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Model
+data/
+qwen25_blog_style_lora/
+
+# macOS files
+.DS_Store
